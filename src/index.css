@@ -1,0 +1,7 @@
+@import url("https://googleapis.com");
+@import "tailwindcss";
+
+@theme {
+  /* Membuat utility class khusus bernama "font-title" */
+  --font-title: "Poppins";
+}
