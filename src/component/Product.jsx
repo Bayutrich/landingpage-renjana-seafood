@@ -37,8 +37,8 @@ const Product = () => {
       <div aria-hidden="true" className="pointer-events-none absolute inset-0 bg-linear-to-b from-slate-950 via-slate-800/35 to-slate-950" />
       <motion.div
         initial={{ opacity: 0, y: 80 }}
-        whileInView={{ opacity: 1, y: 0, transition: { delay: 0.3, duration: 0.5, ease: "easeOut" } }}
-        viewport={{ once: false, amount: 0.6 }}
+        whileInView={{ opacity: 1, y: 0, transition: { delay: 0.7, duration: 0.7, ease: "easeOut" } }}
+        viewport={{ once: false, amount: 0.8 }}
         className="relative mx-auto w-full max-w-5xl"
         role="group"
         aria-label="Carousel produk seafood"
