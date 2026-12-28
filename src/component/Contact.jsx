@@ -14,7 +14,7 @@ const textReveal = (delay) => ({
 
 const Contact = () => {
   return (
-    <section id="contact" aria-labelledby="contact-title" className="relative isolate flex h-dvh snap-start items-center justify-center overflow-hidden px-6 sm:px-8 md:px-12 lg:px-20">
+    <section id="contact" aria-labelledby="contact-title" className="relative isolate flex h-dvh snap-start snap-always items-center justify-center overflow-hidden px-6 sm:px-8 md:px-12 lg:px-20">
       <img src={homeImage} alt="" aria-hidden="true" className="absolute inset-0 h-full w-full object-cover object-[center_45%]" fetchPriority="high" />
       <div aria-hidden="true" className="absolute inset-0 bg-linear-to-t from-slate-950/55 via-slate-950/55 to-slate-950" />
 

@@ -4,7 +4,7 @@ import katalogFile from "../assets/home/katalog_renjana.pdf";
 
 // Animation variants for text reveal
 const textReveal = (delay) => ({
-  initial: { opacity: 0, y: 80 },
+  initial: { opacity: 0, y: 30 },
   whileInView: {
     opacity: 1,
     y: 0,
@@ -15,7 +15,7 @@ const textReveal = (delay) => ({
 
 const Hero = () => {
   return (
-    <section id="home" aria-labelledby="home-title" className="relative isolate flex h-dvh snap-start items-center justify-center overflow-hidden px-6 sm:px-8 md:px-12 lg:px-20">
+    <section id="home" aria-labelledby="home-title" className="relative isolate flex h-dvh snap-start snap-always items-center justify-center overflow-hidden px-6 sm:px-8 md:px-12 lg:px-20">
       <img src={homeImage} alt="" aria-hidden="true" className="absolute inset-0 h-full w-full object-cover object-[center_45%]" fetchPriority="high" />
       <div aria-hidden="true" className="absolute inset-0 bg-linear-to-b from-slate-950/55 via-slate-950/55 to-slate-950" />
 
