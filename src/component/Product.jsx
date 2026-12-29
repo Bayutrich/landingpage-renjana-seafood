@@ -93,7 +93,7 @@ const Product = () => {
         </button>
 
         <p className="absolute left-1/2 top-full mt-5 -translate-x-1/2 text-center text-sm tracking-widest text-slate-400" aria-live="polite">
-          Renjana Product | {String(activeIndex + 1).padStart(2, "0")} <span className=" text-slate-600">/</span> {String(productCount).padStart(2, "0")} |
+          Product | {String(activeIndex + 1).padStart(2, "0")} <span className=" text-slate-600">/</span> {String(productCount).padStart(2, "0")} |
         </p>
       </motion.div>
     </section>
