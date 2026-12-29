@@ -1,5 +1,5 @@
 import MainLayout from "./component/MainLayout";
-import Hero from "./component/Hero";
+import Home from "./component/Home";
 import About from "./component/About";
 import Product from "./component/Product";
 import Location from "./component/Location";
@@ -9,7 +9,7 @@ function App() {
   return (
     <>
       <MainLayout>
-        <Hero />
+        <Home />
         <About />
         <Product />
         <Location />

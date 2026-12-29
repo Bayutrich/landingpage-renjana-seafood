@@ -7,9 +7,9 @@ const textReveal = (delay) => ({
   whileInView: {
     opacity: 1,
     y: 0,
-    transition: { delay, duration: 0.6, ease: "easeOut" },
+    transition: { delay, duration: 0.5, ease: "easeOut" },
   },
-  viewport: { once: false, amount: 0.8 },
+  viewport: { once: false, amount: 0.6 },
 });
 
 const Contact = () => {
@@ -19,13 +19,13 @@ const Contact = () => {
       <div aria-hidden="true" className="absolute inset-0 bg-linear-to-t from-slate-950/55 via-slate-950/55 to-slate-950" />
 
       <div className="relative z-10 mx-auto w-full max-w-4xl translate-y-10 text-center">
-        <motion.p {...textReveal(0.7)} className="text-sm tracking-[0.3em] text-white/85">
+        <motion.p {...textReveal(0.4)} className="text-sm tracking-[0.3em] text-white/85">
           Punya Pertanyaan?
         </motion.p>
-        <motion.h1 {...textReveal(1)} id="contact-title" className="font-title mx-auto max-w-[18ch] text-4xl font-bold leading-tight text-white sm:text-4xl lg:text-5xl">
+        <motion.h1 {...textReveal(0.7)} id="contact-title" className="font-title mx-auto max-w-[18ch] text-4xl font-bold leading-tight text-white sm:text-4xl lg:text-5xl">
           Yuk Mulai Order Sekarang!
         </motion.h1>
-        <motion.div {...textReveal(1.3)} className="mt-4 flex flex-wrap justify-center gap-3">
+        <motion.div {...textReveal(1)} className="mt-4 flex flex-wrap justify-center gap-3">
           <a
             href="https://wa.me/628975460702"
             target="_blank"
