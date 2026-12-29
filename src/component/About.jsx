@@ -16,10 +16,10 @@ const About = () => {
   return (
     <>
       <section id="about" aria-labelledby="about-title" className="relative isolate flex h-dvh snap-start snap-always items-center justify-center overflow-hidden px-6 sm:px-8 md:px-12 lg:px-20">
-        {/* Hero Title & Content */}
+        {/* Title & Content */}
         <div className="mx-auto grid w-full max-w-6xl grid-cols-1 items-center gap-4 md:gap-10 md:grid-cols-[20rem_minmax(0,1fr)] lg:grid-cols-[25rem_minmax(0,1fr)]">
           <div className="order-2 text-center md:order-2 md:text-left">
-            <motion.h1 {...textReveal(0.7)} id="home-title" className="font-title mx-auto max-w-[18ch] text-3xl font-bold leading-tight text-white sm:text-4xl md:mx-0 md:max-w-none lg:text-5xl">
+            <motion.h1 {...textReveal(0.7)} id="about-title" className="font-title mx-auto max-w-[18ch] text-3xl font-bold leading-tight text-white sm:text-4xl md:mx-0 md:max-w-none lg:text-5xl">
               Tentang Kami
             </motion.h1>
             <motion.p {...textReveal(1)} className="mt-1 text-sm tracking-widest text-white">
