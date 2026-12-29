@@ -33,7 +33,7 @@ const Product = () => {
   if (productCount === 0) return null;
 
   return (
-    <section id="product" aria-label="Produk seafood" className="relative isolate flex min-h-dvh snap-center items-center justify-center overflow-hidden px-5 py-12 md:px-10 lg:px-20">
+    <section id="product" aria-label="Produk seafood" className="relative isolate flex min-h-dvh snap-center snap-always items-center justify-center overflow-hidden px-5 py-12 md:px-10 lg:px-20">
       <div aria-hidden="true" className="pointer-events-none absolute inset-0 bg-linear-to-b from-slate-950 via-slate-800/35 to-slate-950" />
       <motion.div
         initial={{ opacity: 0, y: 80 }}
