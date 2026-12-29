@@ -15,10 +15,24 @@ const textReveal = (delay) => ({
 const About = () => {
   return (
     <>
-      <section id="about" aria-labelledby="about-title" className="relative isolate flex h-dvh snap-start snap-always items-center justify-center overflow-hidden px-6 sm:px-8 md:px-12 lg:px-20">
+      <section id="about" aria-labelledby="about-title" className="relative isolate flex min-h-dvh snap-start snap-always items-center justify-center overflow-hidden px-6 sm:px-8 md:px-12 lg:px-20 py-12">
         {/* Title & Content */}
         <div className="mx-auto grid w-full max-w-6xl grid-cols-1 items-center gap-4 md:gap-10 md:grid-cols-[20rem_minmax(0,1fr)] lg:grid-cols-[25rem_minmax(0,1fr)]">
-          <div className="order-2 text-center md:order-2 md:text-left">
+          {/* Hero IMG */}
+          <motion.div
+            initial={{ opacity: 0, x: -60 }}
+            whileInView={{
+              opacity: 1,
+              x: 0,
+              transition: { delay: 0.7, duration: 0.6, ease: "easeOut" },
+            }}
+            viewport={{ once: false, amount: 0.8 }}
+            className="mx-auto h-45 w-45 overflow-hidden rounded-2xl sm:h-55 sm:w-55 md:h-80 md:w-53 lg:h-100 lg:w-60"
+          >
+            <img src={aboutImage} alt="About" className="h-full w-full object-cover object-[center_45%] transition-transform duration-300 ease-out hover:scale-105 active:scale-105 motion-reduce:transition-none" fetchPriority="high" />
+          </motion.div>
+
+          <div className="text-center md:text-left">
             <motion.h1 {...textReveal(0.7)} id="about-title" className="font-title mx-auto max-w-[18ch] text-3xl font-bold leading-tight text-white sm:text-4xl md:mx-0 md:max-w-none lg:text-5xl">
               Tentang Kami
             </motion.h1>
@@ -29,20 +43,6 @@ const About = () => {
               Kami berfokus pada penyediaan produk seafood yang berkualitas dengan menjaga kelayakan produk. Kami menerapkan manajemen waktu agar proses distribusi berjalan dengan baik.
             </motion.p>
           </div>
-
-          {/* Hero IMG */}
-          <motion.div
-            initial={{ opacity: 0, x: -60 }}
-            whileInView={{
-              opacity: 1,
-              x: 0,
-              transition: { delay: 0.7, duration: 0.6, ease: "easeOut" },
-            }}
-            viewport={{ once: false, amount: 0.8 }}
-            className="order-1 mx-auto h-45 w-45 overflow-hidden rounded-2xl md:order-1 sm:h-55 sm:w-55 md:h-80 md:w-53 lg:h-100 lg:w-60"
-          >
-            <img src={aboutImage} alt="About" className="h-full w-full object-cover object-[center_45%] transition-transform duration-300 ease-out hover:scale-105 active:scale-105 motion-reduce:transition-none" fetchPriority="high" />
-          </motion.div>
         </div>
       </section>
     </>
