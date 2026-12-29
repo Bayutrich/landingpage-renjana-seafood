@@ -38,7 +38,7 @@ const MainLayout = ({ children }) => {
   }, []);
 
   return (
-    <div ref={scrollContainerRef} className="scrollbar-none h-dvh snap-y snap-mandatory overflow-x-hidden overflow-y-auto scroll-smooth bg-slate-950 text-white">
+    <div ref={scrollContainerRef} className="scrollbar-none h-dvh snap-y snap-proximity md:snap-mandatory overflow-x-hidden overflow-y-auto scroll-smooth bg-slate-950 text-white">
       <Navbar activeSection={activeSection} onNavigate={navigateToSection} />
       <main>{children}</main>
     </div>
