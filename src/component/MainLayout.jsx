@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from "react";
+import { useCallback, useEffect, useRef, useState } from "react";
 import { animate } from "motion/react";
 import Navbar from "./Navbar";
 
@@ -9,7 +9,7 @@ const MainLayout = ({ children }) => {
   const animationRef = useRef(null);
 
   // Satu-satunya fungsi yang menggerakkan halaman
-  const scrollToIndex = (index) => {
+  const scrollToIndex = useCallback((index) => {
     const container = scrollContainerRef.current;
     const sections = container.querySelectorAll("main section[id]");
     const target = sections[Math.min(Math.max(index, 0), sections.length - 1)];
@@ -17,24 +17,26 @@ const MainLayout = ({ children }) => {
     if (Math.abs(to - container.scrollTop) < 1) return;
 
     animationRef.current?.stop();
-    const animation = animate(container.scrollTop, to, {
+    animationRef.current = animate(container.scrollTop, to, {
       duration: 0.7,
       ease: [0.65, 0, 0.35, 1],
       onUpdate: (value) => (container.scrollTop = value),
       onComplete: () => (animationRef.current = null),
     });
-    animationRef.current = animation;
-  };
+  }, []);
 
-  const navigateToSection = (href) => {
-    const sections = [...scrollContainerRef.current.querySelectorAll("main section[id]")];
-    const index = sections.findIndex((section) => section.id === href.slice(1));
-    if (index < 0) return false;
+  const navigateToSection = useCallback(
+    (href) => {
+      const sections = [...scrollContainerRef.current.querySelectorAll("main section[id]")];
+      const index = sections.findIndex((section) => section.id === href.slice(1));
+      if (index < 0) return false;
 
-    window.history.pushState(null, "", href);
-    scrollToIndex(index);
-    return true;
-  };
+      window.history.pushState(null, "", href);
+      scrollToIndex(index);
+      return true;
+    },
+    [scrollToIndex],
+  );
 
   useEffect(() => {
     const container = scrollContainerRef.current;
@@ -93,7 +95,7 @@ const MainLayout = ({ children }) => {
       animationRef.current?.stop();
       animationRef.current = null;
     };
-  }, []);
+  }, [navigateToSection, scrollToIndex]);
 
   useEffect(() => {
     const scrollContainer = scrollContainerRef.current;
