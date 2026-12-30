@@ -14,7 +14,7 @@ const textReveal = (delay) => ({
 const Location = () => {
   return (
     <>
-      <section id="location" aria-labelledby="location-title" className="relative isolate flex min-h-dvh snap-start snap-always items-center justify-center overflow-hidden px-6 py-12 sm:px-8 md:px-12 lg:px-20">
+      <section id="location" aria-labelledby="location-title" className="relative isolate flex min-h-dvh items-center justify-center overflow-hidden px-6 py-12 sm:px-8 md:px-12 lg:px-20">
         {/* Title & Content */}
         <div className="mx-auto grid w-full max-w-6xl grid-cols-1 items-center gap-4 md:gap-10 md:grid-cols-[20rem_minmax(0,1fr)] lg:grid-cols-[25rem_minmax(0,1fr)]">
           <div className="order-1 text-center md:order-2 md:text-left">
