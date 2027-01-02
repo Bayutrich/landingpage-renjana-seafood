@@ -36,14 +36,14 @@ const Product = () => {
     <section id="product" aria-label="Produk seafood" className="relative isolate flex min-h-dvh items-center justify-center overflow-hidden px-5 py-12 md:px-10 lg:px-20">
       <div aria-hidden="true" className="pointer-events-none absolute inset-0 bg-linear-to-b from-slate-950 via-slate-800/35 to-slate-950" />
       <motion.div
-        initial={{ opacity: 0, y: 80 }}
+        initial={{ opacity: 0, y: 60 }}
         whileInView={{ opacity: 1, y: 0, transition: { delay: 0.4, duration: 0.5, ease: "easeOut" } }}
         viewport={{ once: false, amount: 0.6 }}
         className="relative mx-auto w-full max-w-5xl"
         role="group"
         aria-label="Carousel produk seafood"
       >
-        <div className="relative h-[min(64vh,36rem)] min-h-80">
+        <div className="relative h-[min(60vh,36rem)] min-h-70">
           {dataProduct.map((product, index) => {
             const offset = getOffset(index);
             const distance = Math.abs(offset);

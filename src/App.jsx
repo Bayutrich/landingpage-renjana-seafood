@@ -4,10 +4,12 @@ import About from "./component/About";
 import Product from "./component/Product";
 import Location from "./component/Location";
 import Contact from "./component/Contact";
+import LoadingScreen from "./component/LoadingScreen";
 
 function App() {
   return (
     <>
+      <LoadingScreen />
       <MainLayout>
         <Home />
         <About />
